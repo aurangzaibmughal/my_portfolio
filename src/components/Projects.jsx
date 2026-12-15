@@ -48,6 +48,22 @@ const Projects = () => {
 
               {/* Content */}
               <div className="relative p-4 sm:p-6 lg:p-8 h-full flex flex-col">
+                {/* Project Image */}
+                {project.image && (
+                  <div
+                    className="mb-4 rounded-xl overflow-hidden border border-lime/15 h-44 sm:h-48 flex items-center justify-center"
+                    style={project.imageBg ? { backgroundColor: project.imageBg } : undefined}
+                  >
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className={`w-full h-full transition-transform duration-500 group-hover:scale-105 ${
+                        project.imageFit === 'contain' ? 'object-contain p-6' : 'object-cover'
+                      }`}
+                    />
+                  </div>
+                )}
+
                 {/* Tags */}
                 <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-3 sm:mb-4">
                   {project.tags.map((tag, i) => (
