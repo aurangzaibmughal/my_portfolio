@@ -77,15 +77,6 @@ export const projectsData = [
     size: 'md:col-span-2 lg:col-span-2',
   },
   {
-    id: 1,
-    title: 'Physical AI & Humanoid Robotics Textbook',
-    tags: ['Docusaurus', 'FastAPI', 'Cohere API', 'Qdrant', 'Vercel'],
-    description: 'Bilingual (EN/UR) 13-week course site with RAG chatbot, vector search, and Neon Postgres conversation history.',
-    link: 'https://ai-book-five-mauve.vercel.app',
-    github: null,
-    size: 'md:col-span-2 lg:row-span-2',
-  },
-  {
     id: 2,
     title: 'Digital FTE — AI Automation Employee',
     tags: ['Claude Code', 'MCP', 'Python', 'Gmail', 'Obsidian'],
