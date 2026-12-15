@@ -83,7 +83,7 @@ export const projectsData = [
     description: 'Autonomous AI assistant system with Gmail automation, LinkedIn posting, WhatsApp integration & memory layer.',
     link: null,
     github: null,
-    size: 'lg:row-span-2',
+    size: '',
   },
   {
     id: 3,
